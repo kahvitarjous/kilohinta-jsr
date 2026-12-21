@@ -1,0 +1,14 @@
+{
+  "name": "@kahvitarjous/kilohinta",
+  "version": "1.0.0",
+  "exports": "./mod.ts",
+  "license": "MIT",
+  "publish": {
+    "include": [
+      "mod.ts",
+      "README.md",
+      "LICENSE",
+      "jsr.json"
+    ]
+  }
+}
